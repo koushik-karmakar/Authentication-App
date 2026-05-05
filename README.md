@@ -2,21 +2,6 @@
 
 <img src="public/favicon.svg" alt="AuthVault" width="72" height="72" />
 
-# AuthVault
-
-**A production-grade authentication flow — built with React, TypeScript, Vite & Tailwind CSS.**
-
-[![React](https://img.shields.io/badge/React-18.3-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.2-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-5.3-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![FreeAPI](https://img.shields.io/badge/API-FreeAPI-0ea5e9?style=flat-square)](https://freeapi.app/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-0ea5e9?style=flat-square)](./LICENSE)
-
-[Live Demo](#) &nbsp;·&nbsp; [Report Bug](../../issues) &nbsp;·&nbsp; [Request Feature](../../issues)
-
-</div>
-
 ---
 
 ## Overview
@@ -26,16 +11,6 @@
 The project features a refined **dark cyber-industrial UI** with a split-panel layout, animated session indicators, toast notification system, and a fully protected dashboard that renders logged-in user data.
 
 > Built as part of the FreeAPI frontend cohort. Demonstrates real API integration, context-based state management, TypeScript discipline, and polished UI/UX design.
-
----
-
-## Screenshots
-
-> _Add screenshots after deploying. Replace the placeholder paths below._
-
-| Login Screen                      | Register Screen                         | Dashboard                                 |
-| --------------------------------- | --------------------------------------- | ----------------------------------------- |
-| ![Login](./screenshots/login.png) | ![Register](./screenshots/register.png) | ![Dashboard](./screenshots/dashboard.png) |
 
 ---
 
