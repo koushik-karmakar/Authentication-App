@@ -2,6 +2,8 @@
 
 <img src="public/favicon.svg" alt="AuthVault" width="72" height="72" />
 
+</div>
+
 ---
 
 ## Overview
